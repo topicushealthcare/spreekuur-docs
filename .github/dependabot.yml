@@ -1,0 +1,14 @@
+version: 2
+updates:
+  # Renovate handles version updates (see renovate.json); Dependabot is only used for security updates.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    # 0 disables version updates; security updates are not affected by this limit.
+    open-pull-requests-limit: 0
+    groups:
+      npm-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
